@@ -1,0 +1,272 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- basic -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- mobile metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="initial-scale=1, maximum-scale=1">
+    <!-- site metas -->
+    <title>Brake_Fault_in_Heavy_Transports</title>
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="{% static 'main/bootstrap.min.css' %}">
+    <!-- style css -->
+    <link rel="stylesheet" href="{% static 'main/style.css' %}">
+    <!-- Responsive-->
+    <link rel="stylesheet" href="{% static 'main/responsive.css' %}">
+    <!-- fevicon -->
+    <link rel="icon" href="{% static 'main/fevicon.png' %}S" type="image/gif" />
+    <!-- Scrollbar Custom CSS -->
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+    <link rel="stylesheet" href="{%static 'main/owl.carousel.min.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css"
+        media="screen">
+    <link rel="stylesheet" href="https://rawgit.com/LeshikJanz/libraries/master/Bootstrap/baguetteBox.min.css">
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script><![endif]-->
+    <script>
+        function myFunction() {
+        alert("Your Vote was Successfully Submited");
+        }
+    </script>
+    <style>
+        .custom-button {
+            color: rgb(22, 211, 236);
+            background-color:rgb(22, 211, 236);
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+        }
+        </style>
+        <script>
+            function myFunction() {
+            alert("Your Vote was Successfully Submited");
+            }
+        </script>
+        <style>
+            .otp-input-wrapper {
+                width: 240px;
+                text-align: left;
+                display: inline-block;
+              }
+              .otp-input-wrapper input {
+                padding: 0;
+                width: 264px;
+                font-size: 32px;
+                font-weight: 600;
+                color: #3e3e3e;
+                background-color: transparent;
+                border: 0;
+                margin-left: 12px;
+                letter-spacing: 48px;
+                font-family: sans-serif !important;
+              }
+              .otp-input-wrapper input:focus {
+                box-shadow: none;
+                outline: none;
+              }
+              .otp-input-wrapper svg {
+                position: relative;
+                display: block;
+                width: 240px;
+                height: 2px;
+              }
+              
+        </style>
+        <style>
+            .form-control{
+                box-shadow: 1px 0px 8px 0px rgb(161, 190, 190);
+            }
+        </style>
+</head>
+<!-- body -->
+
+<body class="main-layout inner_page">
+    <!-- loader  -->
+    <div class="loader_bg">
+        <div class="loader"><img src="{% static 'main/loading.gif' %}" alt="your-gif" /></div>
+    </div>
+    <!-- end loader -->
+    <!-- top -->
+    <!-- header -->
+    <header class="header-area">
+        <div class="left">
+            <a href="Javascript:void(0)"><i class="fa fa-search" aria-hidden="true"></i></a>
+        </div>
+        <div class="right">
+            <a href="Javascript:void(0)"><i class="fa fa-user" aria-hidden="true"></i></a>
+        </div>
+        <div class="container">
+            <div class="row d_flex">
+                <div class="col-sm-3 logo_sm">
+                    <div class="logo">
+                        <a href="index.html"></a>
+                    </div>
+                </div>
+                <div class="col-lg-10 offset-lg-1 col-md-12 col-sm-9">
+                    <div class="navbar-area">
+                        <nav class="site-navbar">
+                            <ul>
+                                <li><a href="{% url 'home' %}" class="logo_midle">Home</a></li>
+                                <li><a href="{% url 'login'%}">User</a></li>
+                                <li><a href="{% url 'admin'%}">Admin</a></li>
+                                <li><a href="{% url 'about'%}">About</a></li>
+                                <li><a class="active" href="{% url 'contact' %}">Contact </a></li>
+                            </ul>
+                            <button class="nav-toggler">
+                                <span></span>
+                            </button>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <br><br>
+    <div class="container col-12">
+        <div class="row col-6 d_flex">
+            <form method='post' enctype='multipart/form-data'class="d-flex">
+                {% csrf_token %}
+                <img src="{% static 'main/image.png' %}" alt="your-image" class="rounded-image mt- 5" style="height:550px; width:500px;" />
+                <div class="col-4 card d-flex flex-column justify-content-start card-container m-auto" style="height: 300px; width:1100px;box-shadow: 1px 0px 8px 0px rgb(55, 83, 83); margin-top:120px !important; margin-bottom:50px !important;">
+                    <div class="card-body align-items-center text-center"><br>
+                        <div class="otp-input-wrapper">
+                            <h6 class="font-weight-bold">OTP has sent to Your Registered Mobile Number</h6>
+                            <input type="text" name = 'otp'>
+                            <svg viewBox="0 0 240 1" xmlns="http://www.w3.org/2000/svg">
+                              <line x1="0" y1="0" x2="240" y2="0" stroke="#3e3e3e" stroke-width="2" stroke-dasharray="44,22" />
+                            </svg><br><br>
+                          </div>
+                          <input type="submit" value="Submit" class="custom-button d-flex m-auto">
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+
+    <!-- end header -->
+    <!-- end banner -->
+    <!-- coronata -->
+    <br><br><br><br><br><br>
+    
+    <footer>
+        <div class="footer" style="background-color: black; padding: 40px 0;">
+            <div class="container">
+                <div class="row text-white">
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="hedingh3 text_align_left">
+                            <h3 class="footer-heading">Resources</h3>
+                            <ul class="menu_footer">
+                                <li><a href="index.html" class="footer-link">Home</a></li>
+                                <li><a href="javascript:void(0)" class="footer-link">Project Overview</a></li>
+                                <li><a href="javascript:void(0)" class="footer-link">Model Details</a></li>
+                                <li><a href="javascript:void(0)" class="footer-link">Make Your Prediction</a></li>
+                            </ul>
+                        </div>
+                    </div>
+    
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="hedingh3 text_align_left">
+                            <h3 class="footer-heading">About</h3>
+                            <p class="footer-about-text" style="color: #aaa;">This project proposes a secure and explainable artificial intelligence(AI) approach for predicting brake faults in heavy transport vehicles.</p>
+                        </div>
+                    </div>
+    
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="hedingh3 text_align_left">
+                            <h3 class="footer-heading">Contact Us</h3>
+                            <ul class="top_infomation">
+                                <li style="color: #aaa;"><i class="fa fa-map-marker" aria-hidden="true"></i>Pragati Engineering College, Surampalem</li>
+                                <li style="color: #aaa;"><i class="fa fa-phone" aria-hidden="true"></i> Call : +916281572926</li>
+                                <li style="color: #aaa;">
+                                    <i class="fa fa-envelope" aria-hidden="true"></i>
+                                    <span style="margin-left: 5px; color: #aaa;"><a href="mailto:22a31a4478@pragati.ac.in" class="footer-link" style="color: #aaa; ">22a31a4478@pragati.ac.in</a></span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+    
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="hedingh3 text_align_left">
+                            <h3 class="footer-heading">Countries</h3>
+                            <div class="map">
+                                <img src="{% static 'main/map.png' %}" alt="Map" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="copyright text-center" style="margin-top: 30px;">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <p class="footer-text">© 2026 All Rights Reserved. Design by <a href="https://html.design/" class="footer-link">Team-7</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </footer>
+    <!-- Javascript files-->
+    <script src="{% static 'main/jquery.min.js' %}"></script>
+    <script src="{% static 'main/bootstrap.bundle.min.js' %}"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.8.1/baguetteBox.min.js"></script>
+    <script src="{% static 'main/owl.carousel.min.js' %}"></script>
+    <script src="{% static 'main/custom.js' %}"></script>
+    {% if messages %}
+  {% for message in messages %}
+  {% if message.level == DEFAULT_MESSAGE_LEVELS.SUCCESS %}
+  <script>swal({
+          title: "Success!",
+          text: "{{message}}",
+          icon: "success",
+          button: "OK",
+      });
+  </script>
+  
+  {% elif message.level == DEFAULT_MESSAGE_LEVELS.WARNING %}
+  <script>swal({
+          title: "Warning :)",
+          text: "{{message}}",
+          icon: "warning",
+          button: "OK",
+       
+      });
+  </script>
+  {% elif message.level == DEFAULT_MESSAGE_LEVELS.INFO %}
+  <script>swal({
+          title: "info :)",
+          text: "{{message}}",
+          icon: "info",
+          button: "OK",
+      });
+  </script>
+  {% elif message.level == DEFAULT_MESSAGE_LEVELS.ERROR %}
+  <script>swal({
+          title: "error :)",
+          text: "{{message}}",
+          icon: "error",
+          button: "OK",
+      });
+  </script>
+  {% endif %}
+  {% endfor %}
+  {% endif %}
+</body>
+</html>

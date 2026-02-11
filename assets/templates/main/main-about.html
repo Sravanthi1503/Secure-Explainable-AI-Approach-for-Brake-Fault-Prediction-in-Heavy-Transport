@@ -1,0 +1,165 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <!-- basic -->
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <!-- mobile metas -->
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="viewport" content="initial-scale=1, maximum-scale=1">
+      <!-- site metas -->
+      <title>Management_Strategies_for_Break_Fault</title>
+      <meta name="keywords" content="">
+      <meta name="description" content="">
+      <meta name="author" content="">
+      <!-- bootstrap css -->
+      <link rel="stylesheet" href="{% static 'main/bootstrap.min.css' %}">
+      <!-- style css -->
+      <link rel="stylesheet" href="{% static 'main/style.css' %}">
+      <!-- Responsive-->
+      <link rel="stylesheet" href="{% static 'main/responsive.css' %}">
+      <!-- fevicon -->
+      <link rel="icon" href="{% static 'main/fevicon.png' %}" type="image/gif" />
+      <!-- Scrollbar Custom CSS -->
+      <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+       <link rel="stylesheet" href="{% static 'main/owl.carousel.min.css' %}"> 
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css" media="screen">
+      <link rel="stylesheet" href="https://rawgit.com/LeshikJanz/libraries/master/Bootstrap/baguetteBox.min.css">
+      <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script><![endif]-->
+   </head>
+   <!-- body -->
+   <body class="main-layout inner_page">
+      <!-- loader  -->
+      <div class="loader_bg">
+         <div class="loader"><img src="{% static 'main/loading.gif' %}" alt="#"/></div>
+      </div>
+      <!-- end loader -->
+      <!-- top -->
+       <!-- header -->
+         <header class="header-area">
+            <!--div class="left">
+               <a href="Javascript:void(0)"><i class="fa fa-search" aria-hidden="true"></i></a>
+            </div-->
+            <!--div class="right">
+               <a href="Javascript:void(0)"><i class="fa fa-user" aria-hidden="true"></i></a>
+            </div-->
+            <div class="container">
+               <div class="row d_flex">
+                  <div class="col-sm-3 logo_sm">
+                     <div class="logo">
+                        <a href="index.html"></a>
+                     </div>
+                  </div>
+                  <div class="col-lg-10 offset-lg-1 col-md-12 col-sm-9">
+                     <div class="navbar-area">
+                        <nav class="site-navbar">
+                           <ul>
+                              <li><a href="{% url 'home' %}" class="logo_midle">Home</a></li>
+                              <li><a href="{% url 'login'%}">User</a></li>
+                              <li><a href="{% url 'admin'%}">Admin</a></li>
+                              <li><a href="{% url 'about'%}">About</a></li>
+                              <li><a  class="active" href="{% url 'contact' %}" style="color: white;">Contact </a></li>
+                           </ul>
+                           <button class="nav-toggler">
+                           <span></span>
+                           </button>
+                        </nav>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </header>
+      <!-- end header -->
+      <!-- about -->
+      <div class="about">
+         <div class="container_width">
+            <div class="row d_flex">
+                   <div class="col-md-7">
+                  <div class="titlepage text_align_left">
+                     <h2> Management_Strategies_for_Break_fault</h2>
+                     <p style="text-align: justify;">A secure explainable AI (XAI) approach for brake fault prediction in heavy transport enables accurate and interpretable predictions on brake failures by leveraging vehicle sensor data while safeguarding privacy. It uses privacy-preserving methods like federated learning and encryption for data security, while XAI techniques such as SHAP or LIME make the model's reasoning clear to operators. This helps fleet managers understand factors behind brake faults, ensuring compliance with safety standards and improving operational efficiency. Additionally, alerts and integration with maintenance schedules help prevent failures, enhancing safety and reducing downtime</p>
+                     <!--a class="read_more" href="{% url 'about' %}">About More</a-->
+                  </div>
+               </div>
+               <div class="col-md-5">
+                  <div class="about_img text_align_center">
+                     <figure><img src="{% static 'main/hr_about.jpg' %}" alt="your-image"/></figure>
+                  </div>
+               </div>
+              
+            </div>
+         </div>
+      </div>
+      <!-- end about -->
+      <!--  footer -->
+      <footer>
+         <div class="footer" style="background-color: #1b105c; padding: 40px 0;">
+             <div class="container">
+                 <div class="row text-white">
+                     <div class="col-lg-3 col-md-6 col-sm-6">
+                         <div class="hedingh3 text_align_left">
+                             <h3 class="footer-heading">Resources</h3>
+                             <ul class="menu_footer">
+                                 <li><a href="index.html" class="footer-link">Home</a></li>
+                                 <li><a href="javascript:void(0)" class="footer-link">Project Overview</a></li>
+                                 <li><a href="javascript:void(0)" class="footer-link">Model Details</a></li>
+                                 <li><a href="javascript:void(0)" class="footer-link">Make Your Prediction</a></li>
+                             </ul>
+                         </div>
+                     </div>
+     
+                     <div class="col-lg-3 col-md-6 col-sm-6">
+                         <div class="hedingh3 text_align_left">
+                             <h3 class="footer-heading">About</h3>
+                             <p class="footer-about-text" style="color: #aaa;">This project proposes a secure and explainable artificial intelligence(AI) approach for predicting brake faults in heavy transport vehicles.</p>
+                         </div>
+                     </div>
+     
+                     <div class="col-lg-3 col-md-6 col-sm-6">
+                         <div class="hedingh3 text_align_left">
+                             <h3 class="footer-heading">Contact Us</h3>
+                             <ul class="top_infomation">
+                                 <li style="color: #aaa;"><i class="fa fa-map-marker" aria-hidden="true"></i>Pragati Engineering College ,Surampalem</li>
+                                 <li style="color: #aaa;"><i class="fa fa-phone" aria-hidden="true"></i> Call : +916281572926</li>
+                                 <li style="color: #aaa;">
+                                     <i class="fa fa-envelope" aria-hidden="true"></i>
+                                     <span style="margin-left: 5px; color: #aaa;"><a href="mailto:22a31a4478@pragati.ac.in" class="footer-link" style="color: #aaa; ">22a31a4478@pragati.ac.in</a></span>
+                                 </li>
+                             </ul>
+                         </div>
+                     </div>
+     
+                     <div class="col-lg-3 col-md-6 col-sm-6">
+                         <div class="hedingh3 text_align_left">
+                             <h3 class="footer-heading">Countries</h3>
+                             <div class="map">
+                                 <img src="{% static 'main/map.png' %}" alt="Map" class="img-fluid">
+                             </div>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+     
+             <div class="copyright text-center" style="margin-top: 30px;">
+                 <div class="container">
+                     <div class="row">
+                         <div class="col-md-12">
+                             <p class="footer-text">© 2026 All Rights Reserved. Design by <a href="https://html.design/" class="footer-link">Team-7</a></p>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+         </div>
+         </footer>
+      <!-- end footer -->
+      <!-- Javascript files-->
+      <script src="{% static 'main/jquery.min.js' %}"></script>
+      <script src="{% static 'main/bootstrap.bundle.min.js' %}"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.8.1/baguetteBox.min.js"></script>
+      <script src="{% static 'main/owl.carousel.min.js' %}"></script>
+      <script src="{% static 'main/custom.js' %}"></script>
+   </body>
+</html>
